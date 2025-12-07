@@ -1,2 +1,6 @@
-# these-optomecanique-quantique
-Simulations et analyse des corrélations quantiques dans les systèmes optomécaniques
+# Thèse : Corrélations quantiques dans les systèmes optomécaniques
+
+Ce dépôt contient les codes de simulation et d'analyse pour ma thèse.
+
+## Structure
+- `simulations/` : Scripts Python pour la modélisation
